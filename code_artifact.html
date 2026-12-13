@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>太麺ブロンズパスタ完全ガイド — 1.9mm以上の極太麺が引き出す小麦の甘みと濃厚ソースの黄金律</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Noto Serif JP & Noto Sans JP -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Noto Serif JP"', 'serif'],
+            sans: ['"Noto Sans JP"', 'sans-serif'],
+          },
+          colors: {
+            paper: '#FBF8F3',
+            paperDark: '#F5EFE6',
+            ink: '#1F1B18',
+            inkMuted: '#5C534A',
+            terracotta: '#C84B31',
+            terracottaDark: '#9A341F',
+            basil: '#3D6B48',
+            bronze: '#B8860B',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #FBF8F3;
+      color: #1F1B18;
+      font-feature-settings: "palt";
+    }
+    .mag-border {
+      border-color: #E2D9CB;
+    }
+    .mag-shadow {
+      box-shadow: 0 12px 32px -12px rgba(31, 27, 24, 0.09);
+    }
+    .table-scroll::-webkit-scrollbar {
+      height: 6px;
+    }
+    .table-scroll::-webkit-scrollbar-track {
+      background: #F5EFE6;
+      border-radius: 999px;
+    }
+    .table-scroll::-webkit-scrollbar-thumb {
+      background: #B8860B;
+      border-radius: 999px;
+    }
+    @media print {
+      body {
+        background-color: #FFFFFF !important;
+        color: #000000 !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      section, article {
+        break-inside: avoid;
+      }
+      .mag-shadow {
+        box-shadow: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-terracotta selection:text-white">
+
+  <!-- Sticky Magazine Navigation Bar -->
+  <header class="sticky top-0 z-50 bg-paper/95 backdrop-blur-md border-b mag-border no-print">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-14 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-2.5 shrink-0">
+        <span class="inline-block w-2.5 h-2.5 rounded-full bg-terracotta"></span>
+        <span class="font-serif font-bold text-sm sm:text-base tracking-wider text-ink">LA PASTA BRONZO</span>
+      </a>
+      <nav class="flex items-center gap-1 sm:gap-2 overflow-x-auto py-1 text-xs sm:text-sm font-medium text-inkMuted">
+        <a href="#pasta-section" class="px-3 py-1.5 rounded-full hover:bg-paperDark hover:text-ink transition whitespace-nowrap">01. 太麺6銘柄</a>
+        <a href="#sauce-section" class="px-3 py-1.5 rounded-full hover:bg-paperDark hover:text-ink transition whitespace-nowrap">02. 市販ソース11選</a>
+        <a href="#pairing-section" class="px-3 py-1.5 rounded-full hover:bg-paperDark hover:text-ink transition whitespace-nowrap">03. 黄金ペアリング10選</a>
+        <a href="#column-section" class="px-3 py-1.5 rounded-full hover:bg-paperDark hover:text-ink transition whitespace-nowrap">04. 乳化メソッド＆形状論</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section (Magazine Cover Feature Style) -->
+  <section id="top" class="relative border-b mag-border bg-gradient-to-b from-paperDark/70 to-paper pt-8 pb-14 sm:pt-14 sm:pb-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Magazine Issue Meta -->
+      <div class="flex flex-wrap items-center justify-between gap-2 border-b mag-border pb-3 mb-8 text-xs tracking-[0.2em] uppercase text-inkMuted font-medium">
+        <span>SPECIAL FEATURE // CULINARY ARCHIVE</span>
+        <span>BRONZE DIE &amp; THICK SPAGHETTI 1.9mm–2.2mm</span>
+      </div>
+
+      <!-- Editorial Headline & Lead (Clean Typographic Layout without Illustration) -->
+      <div class="max-w-3xl mx-auto text-center space-y-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-terracotta/10 text-terracotta text-xs font-bold tracking-widest">
+          <span>保存版・美食特集</span>
+        </div>
+        <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.24] tracking-tight text-ink">
+          太麺ブロンズパスタ完全ガイド
+        </h1>
+        <p class="font-serif text-lg sm:text-xl font-semibold text-terracotta leading-relaxed">
+          1.9mm以上の極太麺が引き出す、小麦の甘みと濃厚ソースの黄金律
+        </p>
+        <p class="text-sm sm:text-base text-inkMuted leading-loose text-left sm:text-center">
+          イタリアの伝統製法「ブロンズダイス（青銅製の鋳型）」で押し出されたパスタは、表面に微細な凹凸（ザラつき）を纏う。なかでも直径1.9mmを超える極太のスパゲッティは、噛みしめるほどにデュラム小麦本来の芳醇な甘みと力強い弾力が広がり、濃厚なラグーやクリーム、魚介のソースを余すことなく抱き込む。自宅の食卓をリストランテの一皿へと昇華させる、厳選6銘柄と極上市販ソースの徹底ガイド。
+        </p>
+        <div class="pt-2 flex flex-wrap items-center justify-center gap-3 no-print">
+          <a href="#pasta-section" class="inline-flex items-center justify-center px-5 py-3 rounded-xl bg-ink text-paper text-sm font-bold hover:bg-terracotta transition">
+            6銘柄の比較を見る
+          </a>
+          <a href="#pairing-section" class="inline-flex items-center justify-center px-5 py-3 rounded-xl border mag-border bg-white text-ink text-sm font-bold hover:bg-paperDark transition">
+            ベストペアリング10選へ
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content Container -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 space-y-24">
+
+    <!-- =========================================================
+         SECTION 1: 6 THICK BRONZE PASTA BRANDS
+    ========================================================== -->
+    <section id="pasta-section" class="scroll-mt-20 space-y-10">
+      <div class="border-b-2 border-ink pb-4 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold tracking-[0.2em] text-terracotta uppercase">CHAPTER 01 // PASTA SELECTION</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ink mt-1">太麺ブロンズパスタ 厳選6銘柄</h2>
+        </div>
+        <p class="text-xs sm:text-sm text-inkMuted max-w-md">
+          1.9mm〜2.2mmのブロンズダイス製法スパゲッティを厳選。太さ・100gあたりのコスト目安・500g袋の参考価格を均等3列レイアウトで比較。
+        </p>
+      </div>
+
+      <!-- Comparison Table (3-column spec layout: 太さ / 100g目安 / 500g袋) -->
+      <div class="bg-white rounded-2xl border mag-border mag-shadow overflow-hidden">
+        <div class="px-5 py-3.5 bg-paperDark/80 border-b mag-border flex items-center justify-between">
+          <h3 class="font-serif font-bold text-sm sm:text-base text-ink">スペック＆価格目安 比較一覧表</h3>
+          <span class="text-xs text-inkMuted">※価格は一般的な実売目安（税込）</span>
+        </div>
+        <div class="overflow-x-auto table-scroll">
+          <table class="w-full text-left border-collapse min-w-[640px]">
+            <thead>
+              <tr class="border-b mag-border bg-paper/60 text-xs font-bold text-inkMuted uppercase tracking-wider">
+                <th class="py-3.5 px-5">No. / 銘柄名</th>
+                <th class="py-3.5 px-4 text-center">太さ</th>
+                <th class="py-3.5 px-4 text-center">100g目安</th>
+                <th class="py-3.5 px-4 text-center">500g袋</th>
+                <th class="py-3.5 px-5">特徴・得意なソース</th>
+              </tr>
+            </thead>
+            <tbody id="pasta-table-body" class="divide-y divide-[#EAE2D3] text-sm">
+              <!-- Populated by JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Detailed Cards Grid (Each card features a clean 3-column spec grid: 太さ / 100g目安 / 500g袋) -->
+      <div id="pasta-cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2: 11 COMMERCIAL PASTA SAUCES
+    ========================================================== -->
+    <section id="sauce-section" class="scroll-mt-20 space-y-8">
+      <div class="border-b-2 border-ink pb-4 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold tracking-[0.2em] text-terracotta uppercase">CHAPTER 02 // GOURMET SAUCES</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ink mt-1">市販・定番ソース 11選</h2>
+        </div>
+        <p class="text-xs sm:text-sm text-inkMuted max-w-md">
+          極太ブロンズ麺の強い小麦感と表面のザラつきに負けない、肉系・トマト系・クリーム系・オイル＆魚介系の実力派11ソース。
+        </p>
+      </div>
+
+      <!-- Category Filter Buttons -->
+      <div class="flex flex-wrap items-center gap-2 no-print" id="sauce-filter-bar">
+        <button data-filter="all" class="sauce-filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-ink text-paper transition">
+          すべて表示 (11)
+        </button>
+        <button data-filter="肉系" class="sauce-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border mag-border text-inkMuted hover:text-ink transition">
+          肉系
+        </button>
+        <button data-filter="トマト系" class="sauce-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border mag-border text-inkMuted hover:text-ink transition">
+          トマト系
+        </button>
+        <button data-filter="クリーム系" class="sauce-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border mag-border text-inkMuted hover:text-ink transition">
+          クリーム系
+        </button>
+        <button data-filter="オイル＆魚介系" class="sauce-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border mag-border text-inkMuted hover:text-ink transition">
+          オイル＆魚介系
+        </button>
+      </div>
+
+      <!-- Sauce Cards Grid -->
+      <div id="sauce-cards-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: 10 BEST PAIRINGS BY BUDGET
+    ========================================================== -->
+    <section id="pairing-section" class="scroll-mt-20 space-y-8">
+      <div class="border-b-2 border-ink pb-4 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold tracking-[0.2em] text-terracotta uppercase">CHAPTER 03 // GOLDEN PAIRINGS</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ink mt-1">ベストペアリング 10選</h2>
+        </div>
+        <p class="text-xs sm:text-sm text-inkMuted max-w-md">
+          1食（乾麺100g＋ソース1食分）の合計コスト別に組んだ、食感・香り・濃度の調和が際立つ10通りの黄金コンビネーション。
+        </p>
+      </div>
+
+      <!-- Budget Tier Filter -->
+      <div class="flex flex-wrap items-center gap-2 no-print" id="pairing-filter-bar">
+        <button data-tier="all" class="pairing-filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-ink text-paper transition">
+          全10ペアリング
+        </button>
+        <button data-tier="under450" class="pairing-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border mag-border text-inkMuted hover:text-ink transition">
+          〜450円（デイリー）
+        </button>
+        <button data-tier="450to700" class="pairing-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border mag-border text-inkMuted hover:text-ink transition">
+          450〜700円（ビストロ級）
+        </button>
+        <button data-tier="over700" class="pairing-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-white border mag-border text-inkMuted hover:text-ink transition">
+          700円〜（贅沢リストランテ）
+        </button>
+      </div>
+
+      <!-- Pairing List -->
+      <div id="pairing-cards-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: EDITORIAL COLUMN (EMULSIFICATION & SHAPES)
+    ========================================================== -->
+    <section id="column-section" class="scroll-mt-20 space-y-10">
+      <div class="border-b-2 border-ink pb-4">
+        <span class="text-xs font-bold tracking-[0.2em] text-terracotta uppercase">CHAPTER 04 // TECHNIQUE &amp; SHAPES</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ink mt-1">ブロンズ太麺の乳化仕上げメソッド＆形状別ガイド</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <!-- Emulsification Method -->
+        <article class="lg:col-span-7 bg-white rounded-2xl border mag-border p-6 sm:p-8 mag-shadow space-y-6">
+          <div class="flex items-center gap-3">
+            <span class="px-3 py-1 rounded-full bg-terracotta text-white text-xs font-bold tracking-wider">TECHNIQUE</span>
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-ink">ブロンズ太麺を極上に仕上げる「乳化」4ステップ</h3>
+          </div>
+          <p class="text-sm text-inkMuted leading-relaxed">
+            ブロンズダイス特有の微細な凹凸は、ゆで汁に溶け出した小麦のデンプンとソースの油分を結びつける天然のフィルターとして機能する。市販ソースを使う際も、ひと手間の乳化プロセスを加えるだけで一体感が劇的に高まる。
+          </p>
+
+          <div class="space-y-4">
+            <div class="flex gap-4 p-4 rounded-xl bg-paper border mag-border">
+              <div class="w-8 h-8 rounded-full bg-ink text-paper font-serif font-bold flex items-center justify-center shrink-0">1</div>
+              <div>
+                <h4 class="font-bold text-sm sm:text-base text-ink">塩分濃度は1.0〜1.2%の湯でゆでる</h4>
+                <p class="text-xs sm:text-sm text-inkMuted mt-1 leading-relaxed">
+                  太麺は中心まで味が入りにくいため、湯1リットルに対し塩10〜12gが基準。市販ソース自体の塩分がしっかりしている場合は1.0%に抑えると全体のバランスが整う。
+                </p>
+              </div>
+            </div>
+
+            <div class="flex gap-4 p-4 rounded-xl bg-paper border mag-border">
+              <div class="w-8 h-8 rounded-full bg-ink text-paper font-serif font-bold flex items-center justify-center shrink-0">2</div>
+              <div>
+                <h4 class="font-bold text-sm sm:text-base text-ink">表示より1〜1分半早く引き上げる</h4>
+                <p class="text-xs sm:text-sm text-inkMuted mt-1 leading-relaxed">
+                  フライパンでソースと和えながら加熱する時間を計算に入れ、芯がわずかに残る段階で引き上げる。太麺はこの余熱と吸汁の工程で理想のアルデンテに到達する。
+                </p>
+              </div>
+            </div>
+
+            <div class="flex gap-4 p-4 rounded-xl bg-paper border mag-border">
+              <div class="w-8 h-8 rounded-full bg-ink text-paper font-serif font-bold flex items-center justify-center shrink-0">3</div>
+              <div>
+                <h4 class="font-bold text-sm sm:text-base text-ink">ゆで汁（大さじ2〜3）とオリーブオイルで繋ぐ</h4>
+                <p class="text-xs sm:text-sm text-inkMuted mt-1 leading-relaxed">
+                  温めた市販ソースにデンプンを含んだゆで汁を加え、中火で軽く沸かしながらパスタを投入。仕上げにEXVオリーブオイルをひと回しして手早く煽ると、表面の凹凸にトロリとしたソースが密着する。
+                </p>
+              </div>
+            </div>
+
+            <div class="flex gap-4 p-4 rounded-xl bg-paper border mag-border">
+              <div class="w-8 h-8 rounded-full bg-ink text-paper font-serif font-bold flex items-center justify-center shrink-0">4</div>
+              <div>
+                <h4 class="font-bold text-sm sm:text-base text-ink">火を止めてからチーズ・黒胡椒を合わせる</h4>
+                <p class="text-xs sm:text-sm text-inkMuted mt-1 leading-relaxed">
+                  パルミジャーノやペコリーノを振る際は必ず火を止めてから。高温のまま加えるとチーズがダマになり、ブロンズ麺ならではの滑らかな口当たりが損なわれる。
+                </p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Pasta Shapes Guide -->
+        <aside class="lg:col-span-5 bg-paperDark/80 rounded-2xl border mag-border p-6 sm:p-8 space-y-6">
+          <div>
+            <span class="px-3 py-1 rounded-full bg-basil text-white text-xs font-bold tracking-wider">PASTA SHAPES</span>
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-ink mt-3">ソースに合わせて選ぶパスタ形状</h3>
+            <p class="text-xs sm:text-sm text-inkMuted mt-2 leading-relaxed">
+              極太スパゲッティ以外にも、ブロンズダイス製法の魅力が際立つ代表的なショート＆ロングパスタを押さえておきたい。
+            </p>
+          </div>
+
+          <div class="space-y-4">
+            <div class="bg-white rounded-xl p-4 border mag-border">
+              <div class="flex items-center justify-between">
+                <h4 class="font-serif font-bold text-base text-ink">タリアテッレ（Tagliatelle）</h4>
+                <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-paperDark text-inkMuted">平打ちロング</span>
+              </div>
+              <p class="text-xs text-inkMuted mt-1.5 leading-relaxed">
+                幅6〜8mmの平打ち麺。ボロネーゼや濃厚なきのこクリームなど、肉や具材の粒感が豊かなソースを面全体で受け止める王道の形状。
+              </p>
+            </div>
+
+            <div class="bg-white rounded-xl p-4 border mag-border">
+              <div class="flex items-center justify-between">
+                <h4 class="font-serif font-bold text-base text-ink">リガトーニ（Rigatoni）</h4>
+                <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-paperDark text-inkMuted">極太チューブ</span>
+              </div>
+              <p class="text-xs text-inkMuted mt-1.5 leading-relaxed">
+                外側の縦溝（リガーテ）と大きな空洞の両方にソースが入り込むため、クアトロフォルマッジや濃厚ラグーと抜群の相性を誇る。
+              </p>
+            </div>
+
+            <div class="bg-white rounded-xl p-4 border mag-border">
+              <div class="flex items-center justify-between">
+                <h4 class="font-serif font-bold text-base text-ink">トロフィエ（Trofie）</h4>
+                <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-paperDark text-inkMuted">ねじりショート</span>
+              </div>
+              <p class="text-xs text-inkMuted mt-1.5 leading-relaxed">
+                リグーリア州発祥の細長くねじれた形状。ジェノベーゼやオイル系、魚介の旨みソースが螺旋の溝に絡みつき、もちもちとした食感が楽しめる。
+              </p>
+            </div>
+
+            <div class="bg-white rounded-xl p-4 border mag-border">
+              <div class="flex items-center justify-between">
+                <h4 class="font-serif font-bold text-base text-ink">パッケリ（Paccheri）</h4>
+                <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-paperDark text-inkMuted">超大型円筒</span>
+              </div>
+              <p class="text-xs text-inkMuted mt-1.5 leading-relaxed">
+                カンパニア州の巨大な筒状パスタ。海老のビスクや蟹トマトクリームなど、芳醇な甲殻類ソースをたっぷりまとわせる一皿に最適。
+              </p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Magazine Footer -->
+  <footer class="border-t mag-border bg-paperDark/70 py-12 text-inkMuted">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-terracotta"></span>
+        <span class="font-serif font-bold text-ink tracking-wider">LA PASTA BRONZO — SPECIAL GUIDE</span>
+      </div>
+      <p class="text-center sm:text-right">
+        ※掲載の価格目安は時期・販売店により変動します。各リンクから最新在庫・価格をご確認ください。
+      </p>
+    </div>
+  </footer>
+
+  <!-- Interactive Application Data & Logic -->
+  <script>
+    // =========================================================
+    // 1. DATA: 6 THICK BRONZE PASTA BRANDS (NO BOILING TIME)
+    // =========================================================
+    const pastaData = [
+      {
+        id: "01",
+        brand: "ディ・チェコ",
+        name: "No.12 スパゲッティ",
+        origin: "イタリア・アブルッツォ州",
+        thickness: "1.9mm",
+        price100g: "約75〜110円",
+        price500g: "約380〜550円",
+        tag: "王道スタンダード",
+        bestMatch: "トマトクリーム / 魚介ラグー / ミートソース",
+        description: "低温長時間乾燥とブロンズダイス製法を貫くイタリアの代名詞。1.9mmの堂々たる太さは歯切れがよく、表面の微細な凹凸がオイルやクリームを均一に抱き込む安定感がある。",
+        amazonQuery: "ディチェコ No.12 スパゲッティ 1.9mm",
+        rakutenQuery: "ディチェコ No.12 スパゲッティ 1.9mm"
+      },
+      {
+        id: "02",
+        brand: "ラ・モリサーナ",
+        name: "No.15 スパゲッティ",
+        origin: "イタリア・モリーゼ州",
+        thickness: "1.9mm",
+        price100g: "約65〜90円",
+        price500g: "約320〜450円",
+        tag: "高コスパ定番",
+        bestMatch: "ボロネーゼ / ペペロンチーノ / トマト全般",
+        description: "自社製粉による高タンパクなデュラム小麦と清冽な湧水を使用。ブロンズダイス特有のしっかりとしたザラつきがあり、日常使いしやすい価格帯ながらソースの絡みと弾力のバランスに優れる。",
+        amazonQuery: "ラ・モリサーナ スパゲッティ 1.9mm",
+        rakutenQuery: "ラ・モリサーナ スパゲッティ 1.9mm"
+      },
+      {
+        id: "03",
+        brand: "ガロファロ",
+        name: "No.9 スパゲッティ（グラニャーノIGP）",
+        origin: "イタリア・グラニャーノ",
+        thickness: "1.9mm",
+        price100g: "約90〜120円",
+        price500g: "約450〜600円",
+        tag: "IGP認定の聖地",
+        bestMatch: "蟹トマトクリーム / ビスク / 本格ラグー",
+        description: "パスタの聖地グラニャーノのIGP（保護地理的表示）認定を受けた名門。粗挽きセモリナの豊かな小麦の香りと、ブロンズダイスらしい白く粉を吹いたような質感が魅力。",
+        amazonQuery: "ガロファロ グラニャーノIGP スパゲッティ 1.9mm",
+        rakutenQuery: "ガロファロ グラニャーノIGP スパゲッティ 1.9mm"
+      },
+      {
+        id: "04",
+        brand: "ルンモ",
+        name: "No.3 スパゲッティ",
+        origin: "イタリア・カンパニア州",
+        thickness: "1.9mm",
+        price100g: "約85〜110円",
+        price500g: "約420〜550円",
+        tag: "驚異の弾力保持",
+        bestMatch: "濃厚クリーム / ボロネーゼ / チーズ系",
+        description: "独自の「レンタ・ラヴォラツィオーネ（スロー製法）」により、ゆで伸びしにくく時間が経ってもプリッとした弾力が持続。濃厚なソースとじっくり乳化させても食感が損なわれない。",
+        amazonQuery: "ルンモ スパゲッティ No.3 1.9mm",
+        rakutenQuery: "ルンモ スパゲッティ No.3 1.9mm"
+      },
+      {
+        id: "05",
+        brand: "マルテッリ",
+        name: "スパゲッティ 2.0mm",
+        origin: "イタリア・トスカーナ州",
+        thickness: "2.0mm",
+        price100g: "約240〜260円",
+        price500g: "約1,200〜1,300円",
+        tag: "職人の少量生産",
+        bestMatch: "白トリュフクリーム / 贅沢蟹クリーム / シンプルオイル",
+        description: "トスカーナの小さな家族経営工房で、約50時間もの超低温乾燥を経て作られる工芸品的パスタ。2.0mmのしなやかなコシと上品な小麦の甘みは、最高峰のソースと合わせたい逸品。",
+        amazonQuery: "マルテッリ スパゲッティ 2.0mm",
+        rakutenQuery: "マルテッリ スパゲッティ 2.0mm"
+      },
+      {
+        id: "06",
+        brand: "マンチーニ",
+        name: "スパゲッティ 2.2mm",
+        origin: "イタリア・マルケ州",
+        thickness: "2.2mm",
+        price100g: "約170〜195円",
+        price500g: "約860〜980円",
+        tag: "自社栽培小麦・超極太",
+        bestMatch: "黒豚ボロネーゼ / クアトロフォルマッジ",
+        description: "自社畑で栽培した高品質デュラム小麦のみを使用する農園パスタ。2.2mmという圧倒的な存在感は、噛むほどに芳醇な甘みがあふれ出し、主役級の肉・チーズソースと互角に渡り合う。",
+        amazonQuery: "マンチーニ スパゲッティ 2.2mm",
+        rakutenQuery: "マンチーニ スパゲッティ 2.2mm"
+      }
+    ];
+
+    // =========================================================
+    // 2. DATA: 11 COMMERCIAL PASTA SAUCES
+    // =========================================================
+    const sauceData = [
+      {
+        num: "01",
+        brand: "ピエトロ",
+        name: "おうちパスタ ペペロンチーノ",
+        category: "オイル＆魚介系",
+        price: "約70〜95円 / 1食換算",
+        note: "ボトルタイプ（180ml・約6食分）",
+        description: "フライドガーリックの香ばしさと唐辛子のキレが効いた液体ボトルソース。ブロンズ麺のゆで汁と合わせて乳化させるだけで、小麦の甘みをダイレクトに味わう一皿が完成する。",
+        query: "ピエトロ おうちパスタ ペペロンチーノ"
+      },
+      {
+        num: "02",
+        brand: "日清製粉ウェルナ",
+        name: "青の洞窟 ボロネーゼ",
+        category: "肉系",
+        price: "約320〜350円",
+        note: "1人前（140g）",
+        description: "挽き肉のゴロゴロとした食べ応えと赤ワインの深いコクが際立つ定番レトルト。1.9mmクラスの太麺と合わせることで、肉の旨みと麺の弾力が力強く噛み合う。",
+        query: "青の洞窟 ボロネーゼ"
+      },
+      {
+        num: "03",
+        brand: "MCC",
+        name: "国産ホタテ貝のクリームソース",
+        category: "クリーム系",
+        price: "約330〜380円",
+        note: "1人前（130g）",
+        description: "国産ホタテの繊細な甘みと白ワインが溶け込んだ上品なクリームソース。ブロンズダイスのザラついた麺肌に滑らかに絡み、魚介の余韻を長く引き立てる。",
+        query: "MCC 国産ホタテ貝のクリームソース"
+      },
+      {
+        num: "04",
+        brand: "無印良品",
+        name: "素材の旨みひきたつパスタソース ボロネーゼ",
+        category: "肉系",
+        price: "約390円",
+        note: "1人前（130g）",
+        description: "牛肉と豚肉の合挽き肉に香味野菜の甘みを重ね、化学調味料不使用で仕上げた自然な味わい。デュラム小麦の素朴な風味を活かしたい太麺に寄り添う。",
+        query: "無印良品 素材の旨みひきたつパスタソース ボロネーゼ"
+      },
+      {
+        num: "05",
+        brand: "無印良品",
+        name: "素材の旨みひきたつパスタソース 紅ずわい蟹のトマトクリーム",
+        category: "トマト系",
+        price: "約390円",
+        note: "1人前（130g）",
+        description: "紅ずわい蟹のほぐし身とアメリケーヌの風味に、完熟トマトの酸味と生クリームを調和させた人気作。太麺にたっぷりまとわせると贅沢な満足感が得られる。",
+        query: "無印良品 紅ずわい蟹のトマトクリーム"
+      },
+      {
+        num: "06",
+        brand: "成城石井 desica",
+        name: "トマトと和風だしが決め手 特製ボロネーゼ",
+        category: "肉系",
+        price: "約430〜460円",
+        note: "1人前（130g）",
+        description: "粗挽き肉の旨みにトマトのコクと和風だしの奥行きを重ねた重層的な味わい。1.9mm以上の極太麺に負けない濃厚な濃度と芳醇な香りを持つ。",
+        query: "成城石井 desica 特製ボロネーゼ"
+      },
+      {
+        num: "07",
+        brand: "成城石井 desica",
+        name: "3種きのこのクリームソース 白トリュフ風味",
+        category: "クリーム系",
+        price: "約480〜520円",
+        note: "1人前（130g）",
+        description: "マッシュルーム・エリンギ・ぶなしめじの食感に、封を切った瞬間から広がる白トリュフの芳醇な香り。2.0mm前後の極太麺と和えればリストランテの風格。",
+        query: "成城石井 desica 3種きのこのクリームソース 白トリュフ風味"
+      },
+      {
+        num: "08",
+        brand: "成城石井 desica",
+        name: "ゴルゴンゾーラ薫る濃厚クアトロフォルマッジ",
+        category: "クリーム系",
+        price: "約495円",
+        note: "1人前（110g）",
+        description: "4種チーズの塩味と発酵のコクが凝縮された超濃厚ソース。2.2mmの極太スパゲッティと合わせることで、チーズの重厚感と小麦の甘みが絶妙な均衡を保つ。",
+        query: "成城石井 desica ゴルゴンゾーラ薫る濃厚クアトロフォルマッジ"
+      },
+      {
+        num: "09",
+        brand: "成城石井 desica",
+        name: "生クリームを使用 海老の贅沢ビスクソース",
+        category: "オイル＆魚介系",
+        price: "約500〜530円",
+        note: "1人前（110g）",
+        description: "海老の頭や殻をじっくり炒めて抽出した濃厚なビスクに、北海道産生クリームを合わせた濃密な一袋。ブロンズ麺の凹凸に隙間なく密着し、一口ごとに甲殻類の旨みが広がる。",
+        query: "成城石井 desica 海老の贅沢ビスクソース"
+      },
+      {
+        num: "10",
+        brand: "成城石井 desica",
+        name: "贅沢 蟹トマトクリームソース",
+        category: "トマト系",
+        price: "約538円",
+        note: "1人前（110g）",
+        description: "蟹の豊かな風味と濃厚なトマトクリームが織りなす完成度の高い一皿。極太スパゲッティの弾力に負けない濃密さがあり、黒胡椒をひくだけで極上のメインディッシュになる。",
+        query: "成城石井 desica 贅沢 蟹トマトクリームソース"
+      },
+      {
+        num: "11",
+        brand: "PIETRO A DAY",
+        name: "鹿児島産黒豚の本格ボロネーゼ / 国産紅ずわい蟹と蟹みその絶品クリームソース",
+        category: "肉系",
+        price: "約590円 / 約840円",
+        note: "プレミアムライン（各1人前）",
+        description: "厳選素材の旨みを極限まで引き出したピエトロの最高峰シリーズ。鹿児島産黒豚の甘み溢れるラグー（約590円）も、蟹みその濃密なコクが溶け込むクリーム（約840円）も、2.0〜2.2mmの最高級ブロンズ麺にふさわしい圧倒的クオリティ。",
+        query: "PIETRO A DAY パスタソース"
+      }
+    ];
+
+    // =========================================================
+    // 3. DATA: 10 BEST PAIRINGS BY BUDGET TIER
+    // =========================================================
+    const pairingData = [
+      {
+        rank: "01",
+        tier: "under450",
+        tierLabel: "〜450円",
+        totalCost: "約135〜185円 / 1食",
+        title: "小麦の甘みをダイレクトに味わう黄金アーリオ・オーリオ",
+        pasta: "ラ・モリサーナ No.15 スパゲッティ（1.9mm）",
+        sauce: "ピエトロ おうちパスタ ペペロンチーノ",
+        reason: "シンプルなオイル系こそ、ブロンズダイス特有のザラつきと1.9mmの太さが主役になる。ゆで汁を大さじ2加えて乳化させることで、ガーリックオイルと小麦の甘みが一体化した奥深い味わいに。"
+      },
+      {
+        rank: "02",
+        tier: "under450",
+        tierLabel: "〜450円",
+        totalCost: "約395〜450円 / 1食",
+        title: "王道ボロネーゼ×王道1.9mmの安定感抜群コンビ",
+        pasta: "ディ・チェコ No.12 スパゲッティ（1.9mm）",
+        sauce: "日清製粉ウェルナ 青の洞窟 ボロネーゼ",
+        reason: "歯切れの良いディ・チェコ1.9mmに、赤ワイン香る粗挽きボロネーゼがしっかりと絡みつく。日常のランチをワンランク上の満足感へ引き上げる鉄板の組み合わせ。"
+      },
+      {
+        rank: "03",
+        tier: "under450",
+        tierLabel: "〜450円",
+        totalCost: "約415〜450円 / 1食",
+        title: "もっちり弾力麺にホタテの甘みが溶け込む白のハーモニー",
+        pasta: "ルンモ No.3 スパゲッティ（1.9mm）",
+        sauce: "MCC 国産ホタテ貝のクリームソース",
+        reason: "ゆで伸びしにくいルンモのしなやかなコシが、繊細なホタテクリームの口当たりを際立たせる。仕上げにイタリアンパセリや黒胡椒を添えると香りが一層引き立つ。"
+      },
+      {
+        rank: "04",
+        tier: "450to700",
+        tierLabel: "450〜700円",
+        totalCost: "約465〜500円 / 1食",
+        title: "素材の優しさと小麦の香りを堪能するナチュラル・ラグー",
+        pasta: "ディ・チェコ No.12 スパゲッティ（1.9mm）",
+        sauce: "無印良品 素材の旨みひきたつパスタソース ボロネーゼ",
+        reason: "余計な雑味のない無印良品のボロネーゼが、ディ・チェコならではのデュラムセモリナの香りを引き立てる。重すぎず食べ飽きない絶妙なバランス。"
+      },
+      {
+        rank: "05",
+        tier: "450to700",
+        tierLabel: "450〜700円",
+        totalCost: "約480〜510円 / 1食",
+        title: "聖地グラニャーノ産麺で楽しむ贅沢蟹トマトクリーム",
+        pasta: "ガロファロ No.9 スパゲッティ（1.9mm）",
+        sauce: "無印良品 紅ずわい蟹のトマトクリーム",
+        reason: "粗挽きセモリナの風味豊かなガロファロ1.9mmに、紅ずわい蟹の旨みとトマトの酸味が調和したクリームが密着。ワンコイン前後とは思えない華やかな一皿。"
+      },
+      {
+        rank: "06",
+        tier: "450to700",
+        tierLabel: "450〜700円",
+        totalCost: "約515〜570円 / 1食",
+        title: "和風だしの旨み×持続する弾力の重層ボロネーゼ",
+        pasta: "ルンモ No.3 スパゲッティ（1.9mm）",
+        sauce: "成城石井 desica 特製ボロネーゼ",
+        reason: "隠し味の和風だしが効いた奥深い肉ソースを、ルンモの太麺がしっかりと受け止める。最後まで食感がダレず、噛むほどに肉の旨みと小麦の甘みが重なり合う。"
+      },
+      {
+        rank: "07",
+        tier: "450to700",
+        tierLabel: "450〜700円",
+        totalCost: "約590〜650円 / 1食",
+        title: "甲殻類の濃密ビスクをまとわせるグラニャーノの極み",
+        pasta: "ガロファロ No.9 スパゲッティ（1.9mm）",
+        sauce: "成城石井 desica 海老の贅沢ビスクソース",
+        reason: "海老の殻から抽出した濃厚なビスクソースは、表面の凹凸が深いグラニャーノIGP麺と最高の相性。太麺1本1本がソースのドレスをまとったような濃密な味わい。"
+      },
+      {
+        rank: "08",
+        tier: "450to700",
+        tierLabel: "450〜700円",
+        totalCost: "約665〜690円 / 1食",
+        title: "2.2mmの超極太麺と4種チーズがぶつかり合う濃厚体験",
+        pasta: "マンチーニ スパゲッティ 2.2mm",
+        sauce: "成城石井 desica ゴルゴンゾーラ薫る濃厚クアトロフォルマッジ",
+        reason: "強烈な個性を持つゴルゴンゾーラ入りチーズソースを受け止めきれるのは、自社栽培小麦で作られた2.2mmのマンチーニならでは。黒胡椒をたっぷり挽いてワインと共に。"
+      },
+      {
+        rank: "09",
+        tier: "over700",
+        tierLabel: "700円〜",
+        totalCost: "約720〜780円 / 1食",
+        title: "白トリュフの芳香×トスカーナ職人麺の至高クリーム",
+        pasta: "マルテッリ スパゲッティ 2.0mm",
+        sauce: "成城石井 desica 3種きのこのクリームソース 白トリュフ風味",
+        reason: "約50時間低温乾燥させたマルテッリの気品ある小麦の甘みに、白トリュフときのこの芳醇な香りが溶け合う。自宅で味わえる最高峰のクリームパスタ体験。"
+      },
+      {
+        rank: "10",
+        tier: "over700",
+        tierLabel: "700円〜",
+        totalCost: "約830〜1,100円 / 1食",
+        title: "最高峰の職人太麺×プレミアム素材の究極マリアージュ",
+        pasta: "マンチーニ 2.2mm または マルテッリ 2.0mm",
+        sauce: "PIETRO A DAY 鹿児島産黒豚ボロネーゼ / 紅ずわい蟹と蟹みそクリーム",
+        reason: "国産黒豚の濃密ラグーや蟹みそクリームといった最高級ソースには、イタリア屈指のクラフト太麺を。ソースの重厚感と小麦の存在感が完璧な調和を描く特別な一皿。"
+      }
+    ];
+
+    // =========================================================
+    // RENDER FUNCTIONS
+    // =========================================================
+    function buildSearchLinks(query) {
+      const encoded = encodeURIComponent(query);
+      return {
+        amazon: `https://www.amazon.co.jp/s?k=${encoded}`,
+        rakuten: `https://search.rakuten.co.jp/search/mall/${encoded}/`
+      };
+    }
+
+    function renderPastaSection() {
+      const tableBody = document.getElementById('pasta-table-body');
+      const cardsGrid = document.getElementById('pasta-cards-grid');
+
+      tableBody.innerHTML = pastaData.map(item => `
+        <tr class="hover:bg-paper/80 transition">
+          <td class="py-4 px-5">
+            <div class="flex items-center gap-2.5">
+              <span class="font-serif font-bold text-terracotta text-xs">${item.id}</span>
+              <div>
+                <div class="font-bold text-ink">${item.brand}</div>
+                <div class="text-xs text-inkMuted">${item.name}</div>
+              </div>
+            </div>
+          </td>
+          <td class="py-4 px-4 text-center">
+            <span class="inline-block px-2.5 py-1 rounded-md bg-paperDark font-bold text-ink text-xs">${item.thickness}</span>
+          </td>
+          <td class="py-4 px-4 text-center font-medium text-ink text-xs sm:text-sm">${item.price100g}</td>
+          <td class="py-4 px-4 text-center font-medium text-ink text-xs sm:text-sm">${item.price500g}</td>
+          <td class="py-4 px-5 text-xs text-inkMuted">${item.bestMatch}</td>
+        </tr>
+      `).join('');
+
+      cardsGrid.innerHTML = pastaData.map(item => {
+        const links = buildSearchLinks(item.amazonQuery);
+        return `
+          <article class="bg-white rounded-2xl border mag-border p-6 mag-shadow flex flex-col justify-between space-y-5">
+            <div class="space-y-4">
+              <div class="flex items-start justify-between gap-2">
+                <div>
+                  <span class="font-serif text-xs font-bold tracking-widest text-terracotta">NO.${item.id} // ${item.origin}</span>
+                  <h3 class="font-serif text-xl font-bold text-ink mt-1">${item.brand}</h3>
+                  <p class="text-sm font-medium text-inkMuted">${item.name}</p>
+                </div>
+                <span class="shrink-0 px-2.5 py-1 rounded-full bg-paperDark text-[11px] font-bold text-ink">
+                  ${item.tag}
+                </span>
+              </div>
+
+              <!-- 3-Column Spec Grid: 太さ / 100g目安 / 500g袋 (No boiling time) -->
+              <div class="grid grid-cols-3 gap-2 rounded-xl bg-paper border mag-border p-3 text-center">
+                <div>
+                  <div class="text-[11px] text-inkMuted font-medium">太さ</div>
+                  <div class="font-serif font-bold text-sm sm:text-base text-terracotta mt-0.5">${item.thickness}</div>
+                </div>
+                <div class="border-x mag-border px-1">
+                  <div class="text-[11px] text-inkMuted font-medium">100g目安</div>
+                  <div class="font-bold text-xs sm:text-sm text-ink mt-0.5">${item.price100g}</div>
+                </div>
+                <div>
+                  <div class="text-[11px] text-inkMuted font-medium">500g袋</div>
+                  <div class="font-bold text-xs sm:text-sm text-ink mt-0.5">${item.price500g}</div>
+                </div>
+              </div>
+
+              <p class="text-xs sm:text-sm text-inkMuted leading-relaxed">
+                ${item.description}
+              </p>
+
+              <div class="pt-1">
+                <span class="text-[11px] font-bold text-inkMuted block">相性の良いソース系統</span>
+                <span class="text-xs font-medium text-ink">${item.bestMatch}</span>
+              </div>
+            </div>
+
+            <div class="pt-3 border-t mag-border flex items-center gap-2 no-print">
+              <a href="${links.amazon}" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2 px-3 rounded-lg bg-ink text-paper text-xs font-bold hover:bg-terracotta transition">
+                Amazonで探す
+              </a>
+              <a href="${links.rakuten}" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2 px-3 rounded-lg border mag-border bg-paper text-ink text-xs font-bold hover:bg-paperDark transition">
+                楽天市場で探す
+              </a>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function getCategoryBadgeStyle(category) {
+      if (category === '肉系') return 'bg-terracotta/10 text-terracotta';
+      if (category === 'トマト系') return 'bg-orange-500/10 text-orange-800';
+      if (category === 'クリーム系') return 'bg-amber-500/15 text-amber-900';
+      return 'bg-basil/15 text-basil';
+    }
+
+    function renderSauceSection(filter = 'all') {
+      const grid = document.getElementById('sauce-cards-grid');
+      const filtered = filter === 'all'
+        ? sauceData
+        : sauceData.filter(s => s.category === filter);
+
+      grid.innerHTML = filtered.map(item => {
+        const links = buildSearchLinks(item.query);
+        const badgeClass = getCategoryBadgeStyle(item.category);
+        return `
+          <article class="bg-white rounded-2xl border mag-border p-6 mag-shadow flex flex-col justify-between space-y-5">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-serif text-xs font-bold text-inkMuted">SAUCE #${item.num}</span>
+                <span class="px-2.5 py-1 rounded-full text-[11px] font-bold ${badgeClass}">
+                  ${item.category}
+                </span>
+              </div>
+
+              <div>
+                <div class="text-xs font-bold text-terracotta">${item.brand}</div>
+                <h3 class="font-serif text-lg font-bold text-ink leading-snug mt-0.5">${item.name}</h3>
+              </div>
+
+              <div class="flex items-baseline justify-between rounded-xl bg-paper px-3.5 py-2.5 border mag-border">
+                <span class="text-xs text-inkMuted">${item.note}</span>
+                <span class="font-bold text-sm text-ink">${item.price}</span>
+              </div>
+
+              <p class="text-xs sm:text-sm text-inkMuted leading-relaxed">
+                ${item.description}
+              </p>
+            </div>
+
+            <div class="pt-3 border-t mag-border flex items-center gap-2 no-print">
+              <a href="${links.amazon}" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2 px-3 rounded-lg bg-ink text-paper text-xs font-bold hover:bg-terracotta transition">
+                Amazon検索
+              </a>
+              <a href="${links.rakuten}" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-2 px-3 rounded-lg border mag-border bg-paper text-ink text-xs font-bold hover:bg-paperDark transition">
+                楽天検索
+              </a>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function renderPairingSection(tier = 'all') {
+      const grid = document.getElementById('pairing-cards-grid');
+      const filtered = tier === 'all'
+        ? pairingData
+        : pairingData.filter(p => p.tier === tier);
+
+      grid.innerHTML = filtered.map(item => {
+        const searchTerms = buildSearchLinks(`${item.pasta} ${item.sauce}`);
+        return `
+          <article class="bg-white rounded-2xl border mag-border p-6 sm:p-7 mag-shadow flex flex-col justify-between space-y-5">
+            <div class="space-y-4">
+              <div class="flex flex-wrap items-center justify-between gap-2 border-b mag-border pb-3">
+                <div class="flex items-center gap-2.5">
+                  <span class="font-serif text-lg font-extrabold text-terracotta">PAIRING ${item.rank}</span>
+                  <span class="px-2.5 py-0.5 rounded-full bg-paperDark text-[11px] font-bold text-ink">${item.tierLabel}</span>
+                </div>
+                <span class="text-xs sm:text-sm font-bold text-ink bg-bronze/15 px-3 py-1 rounded-full">
+                  1食合計目安：${item.totalCost}
+                </span>
+              </div>
+
+              <h3 class="font-serif text-lg sm:text-xl font-bold text-ink leading-snug">
+                ${item.title}
+              </h3>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <div class="rounded-xl bg-paper p-3 border mag-border">
+                  <span class="text-[10px] font-bold uppercase tracking-wider text-terracotta block">PASTA / 麺</span>
+                  <span class="text-xs sm:text-sm font-bold text-ink mt-0.5 block">${item.pasta}</span>
+                </div>
+                <div class="rounded-xl bg-paper p-3 border mag-border">
+                  <span class="text-[10px] font-bold uppercase tracking-wider text-basil block">SAUCE / ソース</span>
+                  <span class="text-xs sm:text-sm font-bold text-ink mt-0.5 block">${item.sauce}</span>
+                </div>
+              </div>
+
+              <p class="text-xs sm:text-sm text-inkMuted leading-relaxed">
+                ${item.reason}
+              </p>
+            </div>
+
+            <div class="pt-2 flex items-center justify-end gap-2 no-print">
+              <a href="${searchTerms.amazon}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-terracotta hover:text-terracottaDark transition">
+                <span>この組み合わせの商品をAmazonで探す</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // Event Listeners for Filters
+    document.addEventListener('DOMContentLoaded', () => {
+      renderPastaSection();
+      renderSauceSection();
+      renderPairingSection();
+
+      // Sauce Category Filters
+      const sauceBtns = document.querySelectorAll('.sauce-filter-btn');
+      sauceBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          sauceBtns.forEach(b => {
+            b.classList.remove('bg-ink', 'text-paper', 'font-bold');
+            b.classList.add('bg-white', 'border', 'mag-border', 'text-inkMuted', 'font-medium');
+          });
+          btn.classList.remove('bg-white', 'border', 'mag-border', 'text-inkMuted', 'font-medium');
+          btn.classList.add('bg-ink', 'text-paper', 'font-bold');
+          renderSauceSection(btn.dataset.filter);
+        });
+      });
+
+      // Pairing Budget Tier Filters
+      const pairingBtns = document.querySelectorAll('.pairing-filter-btn');
+      pairingBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          pairingBtns.forEach(b => {
+            b.classList.remove('bg-ink', 'text-paper', 'font-bold');
+            b.classList.add('bg-white', 'border', 'mag-border', 'text-inkMuted', 'font-medium');
+          });
+          btn.classList.remove('bg-white', 'border', 'mag-border', 'text-inkMuted', 'font-medium');
+          btn.classList.add('bg-ink', 'text-paper', 'font-bold');
+          renderPairingSection(btn.dataset.tier);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
